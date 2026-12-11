@@ -1,0 +1,11 @@
+#!name=携程旅行
+#!desc=移除开屏广告，基于V8.98.4版本测试
+
+[Rule]
+DOMAIN,ma-adx.ctrip.com,REJECT
+
+[Map Local]
+^https?:\/\/m\.ctrip\.com\/restapi\/soa2\/13916\/json\/tripAds data-type=text data="{}" status-code=200 header="Content-Type:application/json"
+
+[MITM]
+hostname = %APPEND% m.ctrip.com
