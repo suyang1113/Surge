@@ -1,0 +1,7 @@
+#!name=Wi-Fi万能钥匙
+#!desc=移除开屏广告以及首页净化
+
+[Rule]
+DOMAIN-SUFFIX, ads.umeng.com, REJECT
+DOMAIN-SUFFIX, aishuttler.com, REJECT
+DOMAIN-SUFFIX, wkanx.com, REJECT
